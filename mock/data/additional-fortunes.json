@@ -1,0 +1,177 @@
+[
+  {
+    "id": "fortune_20250801_test001",
+    "calculationMeta": {
+      "seed": "测试用户_1992-03-20_male_20250801",
+      "date": "2025-08-01",
+      "algorithm": "v1.0"
+    },
+    "request": {
+      "name": "测试用户",
+      "birthday": "1992-03-20",
+      "gender": "male",
+      "language": "zh-CN"
+    },
+    "scores": {
+      "overall": 85,
+      "love": 78,
+      "career": 92,
+      "wealth": 73,
+      "health": 88
+    },
+    "luckyElements": {
+      "color": "#FF6B6B",
+      "numbers": [8, 18, 28],
+      "direction": "西北"
+    },
+    "advice": {
+      "overall": "今日运势极佳，是展现才华的好时机。",
+      "love": "桃花运旺盛，已有伴侣的人感情更加稳定。",
+      "career": "工作运势强劲，适合推进重要项目。",
+      "wealth": "偏财运不错，可考虑适度投资。",
+      "health": "精神状态饱满，适合户外活动。"
+    },
+    "summary": "今日运势极佳，是展现才华的好时机。",
+    "timestamp": "2025-08-01T00:00:00Z"
+  },
+  {
+    "id": "fortune_20250801_test002",
+    "calculationMeta": {
+      "seed": "王小明_1988-07-15_male_20250801",
+      "date": "2025-08-01",
+      "algorithm": "v1.0"
+    },
+    "request": {
+      "name": "王小明",
+      "birthday": "1988-07-15",
+      "gender": "male",
+      "language": "zh-CN"
+    },
+    "scores": {
+      "overall": 62,
+      "love": 55,
+      "career": 68,
+      "wealth": 59,
+      "health": 71
+    },
+    "luckyElements": {
+      "color": "#4ECDC4",
+      "numbers": [2, 12, 22],
+      "direction": "正南"
+    },
+    "advice": {
+      "overall": "今日运势平稳，适合稳扎稳打。",
+      "love": "感情需要更多沟通，避免误会。",
+      "career": "工作中保持谨慎，注意细节。",
+      "wealth": "财运一般，建议理性消费。",
+      "health": "注意休息，避免过度劳累。"
+    },
+    "summary": "今日运势平稳，适合稳扎稳打。",
+    "timestamp": "2025-08-01T00:00:00Z"
+  },
+  {
+    "id": "fortune_20250801_test003",
+    "calculationMeta": {
+      "seed": "刘美丽_1995-11-30_female_20250801",
+      "date": "2025-08-01",
+      "algorithm": "v1.0"
+    },
+    "request": {
+      "name": "刘美丽",
+      "birthday": "1995-11-30",
+      "gender": "female",
+      "language": "zh-CN"
+    },
+    "scores": {
+      "overall": 91,
+      "love": 94,
+      "career": 87,
+      "wealth": 89,
+      "health": 93
+    },
+    "luckyElements": {
+      "color": "#FFB6C1",
+      "numbers": [6, 16, 26],
+      "direction": "东北"
+    },
+    "advice": {
+      "overall": "今日是你的幸运日，各方面都很顺利。",
+      "love": "爱情运势爆棚，单身者易遇真命天子。",
+      "career": "事业运势旺盛，有升职加薪的机会。",
+      "wealth": "财运亨通，投资理财都有不错收益。",
+      "health": "身心愉悦，充满活力和正能量。"
+    },
+    "summary": "今日是你的幸运日，各方面都很顺利。",
+    "timestamp": "2025-08-01T00:00:00Z"
+  },
+  {
+    "id": "fortune_20250801_test004",
+    "calculationMeta": {
+      "seed": "陈建国_1980-01-01_male_20250801",
+      "date": "2025-08-01",
+      "algorithm": "v1.0"
+    },
+    "request": {
+      "name": "陈建国",
+      "birthday": "1980-01-01",
+      "gender": "male",
+      "language": "zh-CN"
+    },
+    "scores": {
+      "overall": 45,
+      "love": 38,
+      "career": 52,
+      "wealth": 41,
+      "health": 48
+    },
+    "luckyElements": {
+      "color": "#8B4513",
+      "numbers": [1, 11, 31],
+      "direction": "正西"
+    },
+    "advice": {
+      "overall": "今日运势较低，建议保守行事。",
+      "love": "感情容易出现波折，需要耐心处理。",
+      "career": "工作压力较大，避免冲动决策。",
+      "wealth": "财运不佳，不宜进行投资活动。",
+      "health": "注意身体健康，多休息少熬夜。"
+    },
+    "summary": "今日运势较低，建议保守行事。",
+    "timestamp": "2025-08-01T00:00:00Z"
+  },
+  {
+    "id": "fortune_20250801_test005",
+    "calculationMeta": {
+      "seed": "张雅琪_1993-09-09_female_20250801",
+      "date": "2025-08-01",
+      "algorithm": "v1.0"
+    },
+    "request": {
+      "name": "张雅琪",
+      "birthday": "1993-09-09",
+      "gender": "female",
+      "language": "zh-CN"
+    },
+    "scores": {
+      "overall": 76,
+      "love": 81,
+      "career": 72,
+      "wealth": 74,
+      "health": 79
+    },
+    "luckyElements": {
+      "color": "#9370DB",
+      "numbers": [9, 19, 29],
+      "direction": "正北"
+    },
+    "advice": {
+      "overall": "今日运势良好，适合社交和合作。",
+      "love": "桃花运佳，有机会发展新的感情。",
+      "career": "团队合作顺利，项目进展良好。",
+      "wealth": "财运稳定，可考虑长期投资。",
+      "health": "身体状况良好，心情愉快。"
+    },
+    "summary": "今日运势良好，适合社交和合作。",
+    "timestamp": "2025-08-01T00:00:00Z"
+  }
+] 

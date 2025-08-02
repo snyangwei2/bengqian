@@ -1,0 +1,476 @@
+{
+  "fortunes": [
+    {
+      "id": "fortune_20240115_001",
+      "calculationMeta": {
+        "seed": "张三_1990-05-15_male_20240115",
+        "date": "2024-01-15",
+        "algorithm": "bazi_astrology_numerology"
+      },
+      "request": {
+        "name": "张三",
+        "birthday": "1990-05-15",
+        "gender": "male",
+        "language": "zh-CN"
+      },
+      "scores": {
+        "overall": 78,
+        "love": 82,
+        "career": 75,
+        "wealth": 68,
+        "health": 85
+      },
+      "luckyElements": {
+        "color": "#FFD700",
+        "numbers": [3, 7, 21],
+        "direction": "东南"
+      },
+      "advice": {
+        "overall": "今日整体运势良好，适合进行重要决策。",
+        "love": "感情运势旺盛，单身者有机会遇到心仪对象。",
+        "career": "工作中保持积极态度，会有意外收获。",
+        "wealth": "财运一般，不宜进行高风险投资。",
+        "health": "身体状况良好，可适当增加运动量。"
+      },
+      "timestamp": "2024-01-15T08:30:00Z"
+    },
+    {
+      "id": "fortune_20240115_002",
+      "calculationMeta": {
+        "seed": "李华_1985-12-08_female_20240115",
+        "date": "2024-01-15",
+        "algorithm": "bazi_astrology_numerology"
+      },
+      "request": {
+        "name": "李华",
+        "birthday": "1985-12-08",
+        "gender": "female",
+        "language": "zh-CN"
+      },
+      "scores": {
+        "overall": 65,
+        "love": 70,
+        "career": 88,
+        "wealth": 45,
+        "health": 72
+      },
+      "luckyElements": {
+        "color": "#FF8C00",
+        "numbers": [2, 8, 14],
+        "direction": "西北"
+      },
+      "advice": {
+        "overall": "今日运势平稳，宜静不宜动。",
+        "love": "桃花运不错，已有伴侣者感情和睦。",
+        "career": "事业运势极佳，是展现才华的好时机。",
+        "wealth": "财运较弱，建议控制开支。",
+        "health": "注意饮食健康，避免暴饮暴食。"
+      },
+      "timestamp": "2024-01-15T09:15:00Z"
+    }
+  ],
+  "products": [
+    {
+      "id": "prod_001",
+      "name": "招财金蟾摆件",
+      "category": "风水摆件",
+      "price": 199.00,
+      "originalPrice": 299.00,
+      "currency": "CNY",
+      "images": {
+        "thumbnail": "https://images.unsplash.com/photo-1578662996442-48f60103fc96?w=150&h=150&fit=crop",
+        "medium": "https://images.unsplash.com/photo-1578662996442-48f60103fc96?w=300&h=300&fit=crop",
+        "large": "https://images.unsplash.com/photo-1578662996442-48f60103fc96?w=600&h=600&fit=crop"
+      },
+      "description": "纯铜制作，口含金币，寓意财源广进",
+      "tags": ["招财", "摆件", "铜制"],
+      "seller": {
+        "name": "吉祥阁",
+        "rating": 4.8,
+        "location": "广东深圳"
+      },
+      "stock": 156,
+      "sales": 2341,
+      "fortuneAspects": ["wealth", "overall"],
+      "matchScore": 85,
+      "recommendReason": "根据您的财运分析，此款招财摆件能有效提升财运"
+    },
+    {
+      "id": "prod_002", 
+      "name": "粉水晶手链",
+      "category": "水晶饰品",
+      "price": 158.00,
+      "originalPrice": 198.00,
+      "currency": "CNY",
+      "images": {
+        "thumbnail": "https://images.unsplash.com/photo-1515562141207-7a88fb7ce338?w=150&h=150&fit=crop",
+        "medium": "https://images.unsplash.com/photo-1515562141207-7a88fb7ce338?w=300&h=300&fit=crop",
+        "large": "https://images.unsplash.com/photo-1515562141207-7a88fb7ce338?w=600&h=600&fit=crop"
+      },
+      "description": "天然粉水晶，招桃花，促进人际关系",
+      "tags": ["桃花", "水晶", "手链"],
+      "seller": {
+        "name": "水晶之恋",
+        "rating": 4.9,
+        "location": "江苏南京"
+      },
+      "stock": 89,
+      "sales": 1567,
+      "fortuneAspects": ["love", "overall"],
+      "matchScore": 92,
+      "recommendReason": "您的桃花运旺盛，粉水晶能进一步提升感情运"
+    },
+    {
+      "id": "prod_003",
+      "name": "事业竹节摆件",
+      "category": "风水摆件", 
+      "price": 288.00,
+      "originalPrice": 388.00,
+      "currency": "CNY",
+      "images": {
+        "thumbnail": "https://images.unsplash.com/photo-1452827073306-6e6e661baf57?w=150&h=150&fit=crop",
+        "medium": "https://images.unsplash.com/photo-1452827073306-6e6e661baf57?w=300&h=300&fit=crop",
+        "large": "https://images.unsplash.com/photo-1452827073306-6e6e661baf57?w=600&h=600&fit=crop"
+      },
+      "description": "天然竹材制作，寓意节节高升，事业有成",
+      "tags": ["事业", "竹制", "摆件"],
+      "seller": {
+        "name": "竹韵轩",
+        "rating": 4.7,
+        "location": "浙江杭州"
+      },
+      "stock": 67,
+      "sales": 890,
+      "fortuneAspects": ["career", "overall"],
+      "matchScore": 78,
+      "recommendReason": "您的事业运势良好，此摆件能助您更上一层楼"
+    }
+  ],
+  "translations": {
+    "zh-CN": {
+      "common": {
+        "appName": "本钱运势",
+        "todayFortune": "今日运势",
+        "calculate": "计算运势",
+        "name": "姓名",
+        "birthday": "生日",
+        "gender": "性别",
+        "male": "男",
+        "female": "女",
+        "submit": "提交",
+        "loading": "计算中...",
+        "error": "计算失败，请重试"
+      },
+      "home": {
+        "title": "探索你的运势密码",
+        "subtitle": "基于古老智慧与现代算法，为你揭示今日运势",
+        "startButton": "开始测运势",
+        "features": {
+          "title": "核心功能",
+          "accurate": {
+            "title": "精准算法",
+            "desc": "结合八字、星座、数字命理学等多维度分析"
+          },
+          "comprehensive": {
+            "title": "全面解读",
+            "desc": "涵盖感情、事业、财运、健康等各个方面"
+          },
+          "personalized": {
+            "title": "个性推荐",
+            "desc": "根据运势结果推荐专属开运商品"
+          },
+          "multilang": {
+            "title": "多语支持",
+            "desc": "支持简体中文、繁体中文、英文三种语言"
+          }
+        }
+      },
+      "fortune": {
+        "title": "运势计算",
+        "overall": "综合运势",
+        "love": "感情运势", 
+        "career": "事业运势",
+        "wealth": "财运",
+        "health": "健康运势",
+        "luckyColor": "幸运颜色",
+        "luckyNumbers": "幸运数字",
+        "luckyDirection": "幸运方位",
+        "form": {
+          "personalInfo": "个人信息",
+          "name": "姓名",
+          "namePlaceholder": "请输入您的姓名",
+          "nameRequired": "请输入姓名",
+          "gender": "性别",
+          "genderPlaceholder": "请选择性别",
+          "male": "男",
+          "female": "女",
+          "birthday": "出生日期",
+          "birthdayPlaceholder": "请选择出生日期",
+          "birthtime": "出生时间",
+          "birthtimePlaceholder": "请选择出生时间（可选）",
+          "submit": "开始计算运势",
+          "calculating": "计算中...",
+          "calculateError": "计算失败，请重试"
+        }
+      },
+      "products": {
+        "title": "推荐商品",
+        "loading": "加载中...",
+        "recommended": "推荐商品",
+        "noRecommendations": "暂无推荐商品",
+        "calculateFirst": "先去测运势",
+        "price": "价格",
+        "originalPrice": "原价",
+        "sales": "销量",
+        "stock": "库存",
+        "buyNow": "立即购买",
+        "addToCart": "加入购物车",
+        "viewDetails": "查看详情",
+        "matchScore": "匹配度",
+        "recommendReason": "推荐理由",
+        "off": "折",
+        "intro": {
+          "title": "为您精选的开运好物",
+          "text": "根据您的运势特点，我们为您推荐以下商品，助您提升运势"
+        },
+        "categories": {
+          "accessories": "配饰",
+          "jewelry": "珠宝",
+          "home": "家居",
+          "books": "书籍",
+          "health": "健康",
+          "feng_shui": "风水",
+          "crystal": "水晶",
+          "incense": "香薰"
+        },
+        "loadMore": "加载更多",
+        "loadError": "加载失败"
+      }
+    },
+    "zh-TW": {
+      "common": {
+        "appName": "本錢運勢",
+        "todayFortune": "今日運勢",
+        "calculate": "計算運勢",
+        "name": "姓名",
+        "birthday": "生日",
+        "gender": "性別",
+        "male": "男",
+        "female": "女",
+        "submit": "提交",
+        "loading": "計算中...",
+        "error": "計算失敗，請重試"
+      },
+      "home": {
+        "title": "探索你的運勢密碼",
+        "subtitle": "基於古老智慧與現代算法，為你揭示今日運勢",
+        "startButton": "開始測運勢",
+        "features": {
+          "title": "核心功能",
+          "accurate": {
+            "title": "精準算法",
+            "desc": "結合八字、星座、數字命理學等多維度分析"
+          },
+          "comprehensive": {
+            "title": "全面解讀",
+            "desc": "涵蓋感情、事業、財運、健康等各個方面"
+          },
+          "personalized": {
+            "title": "個性推薦",
+            "desc": "根據運勢結果推薦專屬開運商品"
+          },
+          "multilang": {
+            "title": "多語支持",
+            "desc": "支持簡體中文、繁體中文、英文三種語言"
+          }
+        }
+      },
+      "fortune": {
+        "title": "運勢計算",
+        "overall": "綜合運勢",
+        "love": "感情運勢",
+        "career": "事業運勢", 
+        "wealth": "財運",
+        "health": "健康運勢",
+        "luckyColor": "幸運顏色",
+        "luckyNumbers": "幸運數字",
+        "luckyDirection": "幸運方位",
+        "form": {
+          "personalInfo": "個人信息",
+          "name": "姓名",
+          "namePlaceholder": "請輸入您的姓名",
+          "nameRequired": "請輸入姓名",
+          "gender": "性別",
+          "genderPlaceholder": "請選擇性別",
+          "male": "男",
+          "female": "女",
+          "birthday": "出生日期",
+          "birthdayPlaceholder": "請選擇出生日期",
+          "birthtime": "出生時間",
+          "birthtimePlaceholder": "請選擇出生時間（可選）",
+          "submit": "開始計算運勢",
+          "calculating": "計算中...",
+          "calculateError": "計算失敗，請重試"
+        }
+      },
+      "products": {
+        "title": "推薦商品",
+        "loading": "加載中...",
+        "recommended": "推薦商品",
+        "noRecommendations": "暫無推薦商品",
+        "calculateFirst": "先去測運勢",
+        "price": "價格",
+        "originalPrice": "原價",
+        "sales": "銷量",
+        "stock": "庫存",
+        "buyNow": "立即購買",
+        "addToCart": "加入購物車",
+        "viewDetails": "查看詳情",
+        "matchScore": "匹配度",
+        "recommendReason": "推薦理由",
+        "off": "折",
+        "intro": {
+          "title": "為您精選的開運好物",
+          "text": "根據您的運勢特點，我們為您推薦以下商品，助您提升運勢"
+        },
+        "categories": {
+          "accessories": "配飾",
+          "jewelry": "珠寶",
+          "home": "家居",
+          "books": "書籍",
+          "health": "健康",
+          "feng_shui": "風水",
+          "crystal": "水晶",
+          "incense": "香薰"
+        },
+        "loadMore": "載入更多",
+        "loadError": "載入失敗"
+      }
+    },
+    "en": {
+      "common": {
+        "appName": "Bengqian Fortune",
+        "todayFortune": "Today's Fortune",
+        "calculate": "Calculate Fortune",
+        "name": "Name",
+        "birthday": "Birthday",
+        "gender": "Gender",
+        "male": "Male",
+        "female": "Female",
+        "submit": "Submit",
+        "loading": "Calculating...",
+        "error": "Calculation failed, please try again"
+      },
+      "home": {
+        "title": "Discover Your Fortune Code",
+        "subtitle": "Reveal today's fortune based on ancient wisdom and modern algorithms",
+        "startButton": "Start Fortune Reading",
+        "features": {
+          "title": "Core Features",
+          "accurate": {
+            "title": "Accurate Algorithm",
+            "desc": "Multi-dimensional analysis combining Bazi, astrology, numerology"
+          },
+          "comprehensive": {
+            "title": "Comprehensive Reading",
+            "desc": "Covers love, career, wealth, health and more aspects"
+          },
+          "personalized": {
+            "title": "Personalized Recommendations",
+            "desc": "Recommend exclusive lucky products based on fortune results"
+          },
+          "multilang": {
+            "title": "Multi-language Support", 
+            "desc": "Supports Simplified Chinese, Traditional Chinese, and English"
+          }
+        }
+      },
+      "fortune": {
+        "title": "Fortune Reading",
+        "overall": "Overall Fortune",
+        "love": "Love Fortune",
+        "career": "Career Fortune",
+        "wealth": "Wealth Fortune", 
+        "health": "Health Fortune",
+        "luckyColor": "Lucky Color",
+        "luckyNumbers": "Lucky Numbers",
+        "luckyDirection": "Lucky Direction",
+        "form": {
+          "personalInfo": "Personal Information",
+          "name": "Name",
+          "namePlaceholder": "Please enter your name",
+          "nameRequired": "Please enter your name",
+          "gender": "Gender",
+          "genderPlaceholder": "Please select gender",
+          "male": "Male",
+          "female": "Female",
+          "birthday": "Birthday",
+          "birthdayPlaceholder": "Please select your birthday",
+          "birthtime": "Birth Time",
+          "birthtimePlaceholder": "Please select birth time (optional)",
+          "submit": "Calculate Fortune",
+          "calculating": "Calculating...",
+          "calculateError": "Calculation failed, please try again"
+        }
+      },
+      "products": {
+        "title": "Recommended Products",
+        "loading": "Loading...",
+        "recommended": "Recommended Products",
+        "noRecommendations": "No Recommendations",
+        "calculateFirst": "Calculate Fortune First",
+        "price": "Price",
+        "originalPrice": "Original Price",
+        "sales": "Sales",
+        "stock": "Stock",
+        "buyNow": "Buy Now",
+        "addToCart": "Add to Cart",
+        "viewDetails": "View Details",
+        "matchScore": "Match Score",
+        "recommendReason": "Recommendation Reason",
+        "off": "off",
+        "intro": {
+          "title": "Carefully Selected Fortune Items",
+          "text": "Based on your fortune characteristics, we recommend the following products to enhance your luck"
+        },
+        "categories": {
+          "accessories": "Accessories",
+          "jewelry": "Jewelry",
+          "home": "Home",
+          "books": "Books",
+          "health": "Health",
+          "feng_shui": "Feng Shui",
+          "crystal": "Crystal",
+          "incense": "Incense"
+        },
+        "loadMore": "Load More",
+        "loadError": "Load Error"
+      }
+    }
+  },
+  "history": [
+    {
+      "id": "hist_001",
+      "userId": "user_001",
+      "fortuneId": "fortune_20240115_001",
+      "queryDate": "2024-01-15T08:30:00Z",
+      "name": "张三",
+      "birthday": "1990-05-15",
+      "gender": "male"
+    },
+    {
+      "id": "hist_002", 
+      "userId": "user_002",
+      "fortuneId": "fortune_20240115_002",
+      "queryDate": "2024-01-15T09:15:00Z",
+      "name": "李华",
+      "birthday": "1985-12-08", 
+      "gender": "female"
+    }
+  ],
+  "adminConfig": {
+    "productsLastReload": "2024-01-15T08:00:00Z",
+    "totalProducts": 20,
+    "reloadStatus": "success"
+  }
+} 

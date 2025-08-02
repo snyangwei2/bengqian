@@ -1,0 +1,342 @@
+@use './variables.scss';
+
+.app {
+  position: relative;
+  min-height: 100vh;
+  
+  // 适配iPhone X系列的安全区域
+  @supports (padding: max(0px)) {
+    padding-top: max(0px, env(safe-area-inset-top));
+    padding-bottom: max(0px, env(safe-area-inset-bottom));
+  }
+}
+
+// 页面容器
+.page {
+  min-height: 100vh;
+  background-color: var(--van-gray-1);
+  
+  &__header {
+    background: white;
+    border-bottom: 1px solid var(--van-border-color);
+    position: sticky;
+    top: 0;
+    z-index: $z-index-fixed;
+  }
+  
+  &__content {
+    padding: $spacing-md;
+    
+    &--no-padding {
+      padding: 0;
+    }
+  }
+  
+  &__footer {
+    padding: $spacing-md;
+    background: white;
+    border-top: 1px solid var(--van-border-color);
+  }
+}
+
+// 运势相关组件样式
+.fortune {
+  &-hero {
+    background: linear-gradient(135deg, $primary-color 0%, $secondary-color 100%);
+    color: white;
+    padding: $spacing-xl $spacing-md;
+    text-align: center;
+    border-radius: 0 0 $border-radius-xl $border-radius-xl;
+    
+    &__title {
+      font-size: $font-size-hero;
+      font-weight: bold;
+      margin-bottom: $spacing-sm;
+    }
+    
+    &__subtitle {
+      font-size: $font-size-lg;
+      opacity: 0.9;
+    }
+  }
+  
+  &-form {
+    background: white;
+    border-radius: $border-radius-lg;
+    padding: $spacing-lg;
+    margin: $spacing-md;
+    box-shadow: $shadow-sm;
+    
+    &__title {
+      font-size: $font-size-xl;
+      font-weight: bold;
+      margin-bottom: $spacing-lg;
+      text-align: center;
+    }
+  }
+  
+  &-result {
+    &__header {
+      background: linear-gradient(135deg, $primary-color 0%, $secondary-color 100%);
+      color: white;
+      padding: $spacing-lg;
+      text-align: center;
+      
+      &-title {
+        font-size: $font-size-xxl;
+        font-weight: bold;
+        margin-bottom: $spacing-sm;
+      }
+      
+      &-score {
+        font-size: $font-size-hero;
+        font-weight: bold;
+      }
+    }
+    
+    &__content {
+      padding: $spacing-md;
+    }
+  }
+  
+  &-scores {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(80px, 1fr));
+    gap: $spacing-md;
+    margin: $spacing-lg 0;
+    
+    &__item {
+      text-align: center;
+      
+      &-label {
+        font-size: $font-size-sm;
+        color: var(--van-gray-6);
+        margin-bottom: $spacing-xs;
+      }
+      
+      &-score {
+        font-size: $font-size-xl;
+        font-weight: bold;
+      }
+    }
+  }
+  
+  &-lucky {
+    &__item {
+      @include flex-between;
+      padding: $spacing-sm 0;
+      border-bottom: 1px solid var(--van-border-color);
+      
+      &:last-child {
+        border-bottom: none;
+      }
+      
+      &-label {
+        color: var(--van-gray-6);
+      }
+      
+      &-value {
+        font-weight: bold;
+      }
+    }
+  }
+  
+  &-advice {
+    &__item {
+      margin-bottom: $spacing-md;
+      
+      &:last-child {
+        margin-bottom: 0;
+      }
+      
+      &-title {
+        font-weight: bold;
+        margin-bottom: $spacing-xs;
+        color: var(--van-gray-8);
+      }
+      
+      &-content {
+        color: var(--van-gray-6);
+        line-height: 1.6;
+      }
+    }
+  }
+}
+
+// 商品相关样式
+.product {
+  &-card {
+    background: white;
+    border-radius: $border-radius-lg;
+    overflow: hidden;
+    box-shadow: $shadow-sm;
+    
+    &__image {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+    }
+    
+    &__content {
+      padding: $spacing-md;
+    }
+    
+    &__title {
+      font-weight: bold;
+      margin-bottom: $spacing-xs;
+      @include text-ellipsis;
+    }
+    
+    &__description {
+      color: var(--van-gray-6);
+      font-size: $font-size-sm;
+      margin-bottom: $spacing-sm;
+      @include multi-line-ellipsis(2);
+    }
+    
+    &__price {
+      @include flex-between;
+      align-items: baseline;
+      
+      &-current {
+        font-size: $font-size-lg;
+        font-weight: bold;
+        color: $accent-color;
+      }
+      
+      &-original {
+        font-size: $font-size-sm;
+        color: var(--van-gray-5);
+        text-decoration: line-through;
+        margin-left: $spacing-xs;
+      }
+      
+      &-match {
+        font-size: $font-size-sm;
+        color: $fortune-good;
+        font-weight: bold;
+      }
+    }
+    
+    &__footer {
+      padding: $spacing-sm $spacing-md;
+      border-top: 1px solid var(--van-border-color);
+      @include flex-between;
+      
+      &-info {
+        font-size: $font-size-xs;
+        color: var(--van-gray-5);
+      }
+    }
+  }
+  
+  &-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: $spacing-md;
+    padding: $spacing-md;
+  }
+}
+
+// 历史记录样式
+.history {
+  &-item {
+    background: white;
+    padding: $spacing-md;
+    margin-bottom: $spacing-sm;
+    border-radius: $border-radius-lg;
+    box-shadow: $shadow-sm;
+    
+    &__header {
+      @include flex-between;
+      margin-bottom: $spacing-sm;
+      
+      &-name {
+        font-weight: bold;
+      }
+      
+      &-date {
+        font-size: $font-size-sm;
+        color: var(--van-gray-5);
+      }
+    }
+    
+    &__scores {
+      @include flex-between;
+      
+      &-item {
+        text-align: center;
+        
+        &-label {
+          font-size: $font-size-xs;
+          color: var(--van-gray-5);
+        }
+        
+        &-value {
+          font-weight: bold;
+          margin-top: 2px;
+        }
+      }
+    }
+  }
+}
+
+// 设置页面样式
+.settings {
+  &-section {
+    background: white;
+    margin-bottom: $spacing-md;
+    border-radius: $border-radius-lg;
+    overflow: hidden;
+    
+    &__title {
+      padding: $spacing-md $spacing-md $spacing-sm;
+      font-weight: bold;
+      color: var(--van-gray-8);
+      border-bottom: 1px solid var(--van-border-color);
+    }
+  }
+  
+  &-item {
+    @include flex-between;
+    padding: $spacing-md;
+    border-bottom: 1px solid var(--van-border-color);
+    
+    &:last-child {
+      border-bottom: none;
+    }
+    
+    &__label {
+      color: var(--van-gray-8);
+    }
+    
+    &__value {
+      color: var(--van-gray-5);
+      font-size: $font-size-sm;
+    }
+  }
+}
+
+// 响应式调整
+@include mobile-only {
+  .fortune-scores {
+    grid-template-columns: repeat(3, 1fr);
+  }
+  
+  .product-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@include tablet-up {
+  .page__content {
+    max-width: 768px;
+    margin: 0 auto;
+  }
+}
+
+@include desktop-up {
+  .product-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+} 

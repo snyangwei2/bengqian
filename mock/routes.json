@@ -1,0 +1,7 @@
+{
+  "/api/fortune/calculate": "/fortunes",
+  "/api/products/recommend/*": "/products",
+  "/api/i18n/translations/*": "/translations",
+  "/api/fortune/history/*": "/history",
+  "/api/admin/products/reload": "/adminConfig"
+} 

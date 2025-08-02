@@ -1,0 +1,127 @@
+[
+  {
+    "id": "prod_004",
+    "name": "紫水晶洞摆件",
+    "category": "水晶饰品",
+    "price": 899.00,
+    "originalPrice": 1299.00,
+    "currency": "CNY",
+    "images": {
+      "thumbnail": "https://example.com/products/amethyst-cave-thumb.jpg",
+      "medium": "https://example.com/products/amethyst-cave-med.jpg",
+      "large": "https://example.com/products/amethyst-cave-large.jpg"
+    },
+    "description": "天然紫水晶洞，改善睡眠，提升直觉力",
+    "tags": ["紫水晶", "摆件", "改运"],
+    "seller": {
+      "name": "紫气东来",
+      "rating": 4.9,
+      "location": "广西桂林"
+    },
+    "stock": 23,
+    "sales": 456,
+    "fortuneAspects": ["health", "overall"],
+    "matchScore": 88,
+    "recommendReason": "紫水晶有助于改善健康运势，提升整体运气"
+  },
+  {
+    "id": "prod_005",
+    "name": "貔貅手链",
+    "category": "风水饰品",
+    "price": 328.00,
+    "originalPrice": 468.00,
+    "currency": "CNY",
+    "images": {
+      "thumbnail": "https://example.com/products/pixiu-bracelet-thumb.jpg",
+      "medium": "https://example.com/products/pixiu-bracelet-med.jpg",
+      "large": "https://example.com/products/pixiu-bracelet-large.jpg"
+    },
+    "description": "黄金貔貅手链，招财进宝，镇宅辟邪",
+    "tags": ["貔貅", "黄金", "招财"],
+    "seller": {
+      "name": "金运来",
+      "rating": 4.8,
+      "location": "山东济南"
+    },
+    "stock": 145,
+    "sales": 3240,
+    "fortuneAspects": ["wealth", "overall"],
+    "matchScore": 95,
+    "recommendReason": "貔貅是招财神兽，有助于提升财运"
+  },
+  {
+    "id": "prod_006",
+    "name": "文昌塔摆件",
+    "category": "风水摆件",
+    "price": 256.00,
+    "originalPrice": 356.00,
+    "currency": "CNY",
+    "images": {
+      "thumbnail": "https://example.com/products/wenchang-tower-thumb.jpg",
+      "medium": "https://example.com/products/wenchang-tower-med.jpg",
+      "large": "https://example.com/products/wenchang-tower-large.jpg"
+    },
+    "description": "九层文昌塔，提升学业运势，事业有成",
+    "tags": ["文昌塔", "学业", "事业"],
+    "seller": {
+      "name": "智慧轩",
+      "rating": 4.7,
+      "location": "北京朝阳"
+    },
+    "stock": 78,
+    "sales": 1123,
+    "fortuneAspects": ["career", "overall"],
+    "matchScore": 82,
+    "recommendReason": "文昌塔能提升事业运势，助您学业有成"
+  },
+  {
+    "id": "prod_007",
+    "name": "红绳手链",
+    "category": "风水饰品",
+    "price": 88.00,
+    "originalPrice": 128.00,
+    "currency": "CNY",
+    "images": {
+      "thumbnail": "https://example.com/products/red-rope-thumb.jpg",
+      "medium": "https://example.com/products/red-rope-med.jpg",
+      "large": "https://example.com/products/red-rope-large.jpg"
+    },
+    "description": "本命年红绳手链，辟邪保平安",
+    "tags": ["红绳", "本命年", "辟邪"],
+    "seller": {
+      "name": "平安福",
+      "rating": 4.6,
+      "location": "河南洛阳"
+    },
+    "stock": 567,
+    "sales": 8923,
+    "fortuneAspects": ["health", "overall"],
+    "matchScore": 75,
+    "recommendReason": "红绳有辟邪功效，保佑健康平安"
+  },
+  {
+    "id": "prod_008",
+    "name": "龙龟摆件",
+    "category": "风水摆件",
+    "price": 478.00,
+    "originalPrice": 678.00,
+    "currency": "CNY",
+    "images": {
+      "thumbnail": "https://example.com/products/dragon-turtle-thumb.jpg",
+      "medium": "https://example.com/products/dragon-turtle-med.jpg",
+      "large": "https://example.com/products/dragon-turtle-large.jpg"
+    },
+    "description": "铜制龙龟，化煞镇宅，招财纳福",
+    "tags": ["龙龟", "化煞", "镇宅"],
+    "seller": {
+      "name": "瑞兽轩",
+      "rating": 4.8,
+      "location": "福建厦门"
+    },
+    "stock": 89,
+    "sales": 1456,
+    "fortuneAspects": ["wealth", "career"],
+    "matchScore": 86,
+    "recommendReason": "龙龟能化解煞气，同时招财旺事业"
+  }
+] 
