@@ -238,4 +238,89 @@ export interface UserDocument {
   };
   createdAt: Date;
   updatedAt: Date;
+}
+
+// 新增数据模型类型定义
+export interface ProductDocument {
+  _id?: string;
+  productId: string;
+  category: string;
+  status: 'active' | 'inactive' | 'sold_out';
+  name: {
+    'zh-CN': string;
+    'zh-TW': string;
+    'en-US': string;
+  };
+  description: {
+    'zh-CN': string;
+    'zh-TW': string;
+    'en-US': string;
+  };
+  pricing: {
+    price: number;
+    originalPrice?: number;
+    currency: string;
+    discount?: number;
+  };
+  images: {
+    thumbnail: string;
+    medium: string;
+    large: string;
+    gallery?: string[];
+  };
+  seller: {
+    name: string;
+    rating: number;
+    location: string;
+  };
+  inventory: {
+    stock: number;
+    sales: number;
+    reserved: number;
+  };
+  recommendation: {
+    fortuneAspects: string[];
+    matchScore: number;
+    minScores: {
+      overall?: number;
+      love?: number;
+      career?: number;
+      wealth?: number;
+      health?: number;
+    };
+    tags: string[];
+  };
+  createdAt: Date;
+  updatedAt: Date;
+}
+
+export interface I18nContentDocument {
+  _id?: string;
+  contentId: string;
+  namespace: string;
+  version: string;
+  translations: {
+    'zh-CN': Record<string, any>;
+    'zh-TW': Record<string, any>;
+    'en-US': Record<string, any>;
+  };
+  metadata: {
+    lastEditor: string;
+    changeNote: string;
+    isActive: boolean;
+  };
+  createdAt: Date;
+  updatedAt: Date;
+}
+
+export interface SystemConfigDocument {
+  _id?: string;
+  configKey: string;
+  configValue: any;
+  dataType: 'string' | 'number' | 'boolean' | 'object' | 'array';
+  description: string;
+  category: string;
+  isActive: boolean;
+  createdAt: Date;
+  updatedAt: Date;
 } 

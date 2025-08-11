@@ -175,9 +175,25 @@ const FortuneSchema = new Schema<FortuneDocument>({
 });
 
 // 索引设置
-FortuneSchema.index({ userId: 1, 'calculationMeta.date': 1 });
-FortuneSchema.index({ expiresAt: 1 }, { expireAfterSeconds: 0 });
-FortuneSchema.index({ 'userInfo.birthday': 1, 'userInfo.gender': 1 });
+// 1. 幂等性保证 - 复合唯一索引
+FortuneSchema.index({
+  'userInfo.name': 1,
+  'userInfo.birthday': 1,
+  'userInfo.gender': 1,
+  'calculationMeta.date': 1
+}, { unique: true, name: 'unique_daily_fortune' });
+
+// 2. 用户查询优化
+FortuneSchema.index({ userId: 1, 'calculationMeta.date': -1 }, { name: 'user_date_idx' });
+
+// 3. TTL过期索引
+FortuneSchema.index({ expiresAt: 1 }, { expireAfterSeconds: 0, name: 'ttl_idx' });
+
+// 4. 统计查询优化
+FortuneSchema.index({ 'userInfo.birthday': 1, 'userInfo.gender': 1 }, { name: 'demographics_idx' });
+
+// 5. 创建时间索引
+FortuneSchema.index({ createdAt: -1 }, { name: 'created_desc_idx' });
 
 // 静态方法：根据用户信息查找今日运势
 FortuneSchema.statics.findTodayFortune = function(userId: string, date: string) {

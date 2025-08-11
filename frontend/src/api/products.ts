@@ -2,7 +2,9 @@ import { request } from './http'
 import type {
   ProductRecommendResponse,
   AdminConfigReloadRequest,
-  AdminConfigReloadResponse
+  AdminConfigReloadResponse,
+  Product,
+  Language
 } from '@/types/api'
 
 // 商品API服务
@@ -14,6 +16,76 @@ export const productsApi = {
    */
   getRecommendations(fortuneId: string): Promise<ProductRecommendResponse> {
     return request.get<ProductRecommendResponse>(`/api/products/recommend/${fortuneId}`)
+  },
+
+  /**
+   * 获取商品列表
+   * @param params 查询参数
+   * @returns 商品列表
+   */
+  getProducts(params?: {
+    category?: string
+    page?: number
+    limit?: number
+    language?: Language
+  }): Promise<{
+    products: Product[]
+    pagination: {
+      page: number
+      limit: number
+      total: number
+      hasMore: boolean
+    }
+  }> {
+    return request.get('/api/products', { params })
+  },
+
+  /**
+   * 获取商品分类
+   * @param language 语言
+   * @returns 分类列表
+   */
+  getCategories(language?: Language): Promise<{
+    categories: Array<{
+      id: string
+      name: string
+      icon?: string
+      count: number
+    }>
+  }> {
+    return request.get('/api/products/categories', { params: { language } })
+  },
+
+  /**
+   * 根据ID获取商品详情
+   * @param productId 商品ID
+   * @param language 语言
+   * @returns 商品详情
+   */
+  getProductById(productId: string, language?: Language): Promise<Product> {
+    return request.get<Product>(`/api/products/${productId}`, { params: { language } })
+  },
+
+  /**
+   * 搜索商品
+   * @param query 搜索关键词
+   * @param options 搜索选项
+   * @returns 搜索结果
+   */
+  searchProducts(query: string, options?: {
+    category?: string
+    language?: Language
+  }): Promise<{
+    products: Product[]
+    total: number
+    query: string
+  }> {
+    return request.get('/api/products/search', { 
+      params: { 
+        q: query, 
+        ...options 
+      } 
+    })
   },
 
   /**

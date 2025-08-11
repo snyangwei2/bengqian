@@ -79,8 +79,20 @@ const UserSchema = new Schema<UserDocument>({
 });
 
 // 索引设置
-UserSchema.index({ 'profile.birthday': 1, 'profile.gender': 1 });
-UserSchema.index({ 'statistics.lastFortuneDate': -1 });
+// 1. 用户查找优化
+UserSchema.index({ userId: 1 }, { unique: true, name: 'user_id_unique_idx' });
+
+// 2. 档案查询优化
+UserSchema.index({ 'profile.birthday': 1, 'profile.gender': 1 }, { name: 'profile_demographics_idx' });
+
+// 3. 活跃度分析
+UserSchema.index({ 'statistics.lastFortuneDate': -1 }, { name: 'last_fortune_desc_idx' });
+
+// 4. 创建时间排序
+UserSchema.index({ createdAt: -1 }, { name: 'created_desc_idx' });
+
+// 5. 语言偏好查询
+UserSchema.index({ 'preferences.language': 1 }, { name: 'language_idx' });
 
 // 中间件：更新时自动设置updatedAt
 UserSchema.pre('save', function(next) {

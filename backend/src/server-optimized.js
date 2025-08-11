@@ -593,7 +593,9 @@ app.get(`${API_PREFIX}/i18n/translations/:language`, (req, res, next) => {
           home: "首页",
           fortune: "运势",
           history: "历史",
-          profile: "我的"
+          profile: "我的",
+          confirm: "确定",
+          cancel: "取消"
         },
         home: { 
           title: "本钱运势", 
@@ -655,7 +657,12 @@ app.get(`${API_PREFIX}/i18n/translations/:language`, (req, res, next) => {
             selectBirthtime: "选择出生时间",
             birthtime: "出生时间",
             birthtimePlaceholder: "请选择出生时间（可选）",
-            birthtimeRequired: "请选择出生时间"
+            birthtimeRequired: "请选择出生时间",
+            completeness: "表单完整度",
+            birthtimeHelp: {
+              title: "出生时间说明",
+              message: "出生时间可以提高运势计算的准确性，如不确定可留空"
+            }
           },
           luckyNumbers: "幸运数字", luckyColor: "幸运颜色", luckyDirection: "幸运方位",
           loadingSteps: {
@@ -667,7 +674,8 @@ app.get(`${API_PREFIX}/i18n/translations/:language`, (req, res, next) => {
         result: { 
           title: "运势结果", overall: "综合运势", love: "爱情运势", career: "事业运势", 
           wealth: "财富运势", health: "健康运势", viewProducts: "查看推荐商品", calculateAgain: "重新计算",
-          luckyElements: "幸运元素", advice: "运势建议", dimensions: "运势维度"
+          luckyElements: "幸运元素", advice: "运势建议", dimensions: "运势维度",
+          loading: "加载中...", notFound: "运势数据未找到", backHome: "返回首页", calculatedAt: "计算时间"
         },
                 products: {
           title: "推荐商品",
@@ -698,6 +706,8 @@ app.get(`${API_PREFIX}/i18n/translations/:language`, (req, res, next) => {
         history: {
           title: "历史记录",
           noRecords: "暂无历史记录",
+          empty: "暂无历史记录",
+          calculateNow: "立即测算",
           viewDetail: "查看详情",
           today: "今天",
           yesterday: "昨天",
@@ -777,6 +787,11 @@ app.get(`${API_PREFIX}/i18n/translations/:language`, (req, res, next) => {
           websiteUrl: "https://bengqian.com",
           email: "联系邮箱",
           copyright: "版权所有 © 2024 bengqian.com"
+        },
+        notFound: {
+          title: "页面未找到",
+          message: "抱歉，您访问的页面不存在",
+          backHome: "返回首页"
         }
       },
       'zh-TW': {
@@ -787,7 +802,9 @@ app.get(`${API_PREFIX}/i18n/translations/:language`, (req, res, next) => {
           home: "首頁",
           fortune: "運勢",
           history: "歷史",
-          profile: "我的"
+          profile: "我的",
+          confirm: "確定",
+          cancel: "取消"
         },
         home: { 
           title: "本錢運勢", 
@@ -838,7 +855,8 @@ app.get(`${API_PREFIX}/i18n/translations/:language`, (req, res, next) => {
         result: { 
           title: "運勢結果", overall: "綜合運勢", love: "愛情運勢", career: "事業運勢", 
           wealth: "財富運勢", health: "健康運勢", viewProducts: "查看推薦商品", calculateAgain: "重新計算",
-          luckyElements: "幸運元素", advice: "運勢建議", dimensions: "運勢維度"
+          luckyElements: "幸運元素", advice: "運勢建議", dimensions: "運勢維度",
+          loading: "載入中...", notFound: "運勢資料未找到", backHome: "返回首頁", calculatedAt: "計算時間"
         },
         products: { 
           title: "推薦商品", 
@@ -869,6 +887,8 @@ app.get(`${API_PREFIX}/i18n/translations/:language`, (req, res, next) => {
         history: {
           title: "歷史記錄",
           noRecords: "暫無歷史記錄",
+          empty: "暫無歷史記錄",
+          calculateNow: "立即測算",
           viewDetail: "查看詳情",
           today: "今天",
           yesterday: "昨天",
@@ -948,6 +968,11 @@ app.get(`${API_PREFIX}/i18n/translations/:language`, (req, res, next) => {
           websiteUrl: "https://bengqian.com",
           email: "聯繫郵箱",
           copyright: "版權所有 © 2024 bengqian.com"
+        },
+        notFound: {
+          title: "頁面未找到",
+          message: "抱歉，您訪問的頁面不存在",
+          backHome: "返回首頁"
         }
       },
       'en-US': {
@@ -1009,7 +1034,8 @@ app.get(`${API_PREFIX}/i18n/translations/:language`, (req, res, next) => {
         result: { 
           title: "Fortune Result", overall: "Overall Fortune", love: "Love Fortune", career: "Career Fortune", 
           wealth: "Wealth Fortune", health: "Health Fortune", viewProducts: "View Recommended Products", calculateAgain: "Calculate Again",
-          luckyElements: "Lucky Elements", advice: "Fortune Advice", dimensions: "Fortune Dimensions"
+          luckyElements: "Lucky Elements", advice: "Fortune Advice", dimensions: "Fortune Dimensions",
+          loading: "Loading...", notFound: "Fortune data not found", backHome: "Back to Home", calculatedAt: "Calculated at"
         },
         products: { 
           title: "Recommended Products", 
@@ -1040,6 +1066,8 @@ app.get(`${API_PREFIX}/i18n/translations/:language`, (req, res, next) => {
         history: {
           title: "History",
           noRecords: "No history records",
+          empty: "No history records",
+          calculateNow: "Calculate Now",
           viewDetail: "View Detail",
           today: "Today",
           yesterday: "Yesterday",
@@ -1119,6 +1147,11 @@ app.get(`${API_PREFIX}/i18n/translations/:language`, (req, res, next) => {
           websiteUrl: "https://bengqian.com",
           email: "Contact Email",
           copyright: "Copyright © 2024 bengqian.com"
+        },
+        notFound: {
+          title: "Page Not Found",
+          message: "Sorry, the page you are looking for does not exist",
+          backHome: "Back to Home"
         }
       }
     };

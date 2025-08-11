@@ -1,6 +1,6 @@
 {
   "version": "1.0.0",
-  "lastUpdated": "2024-01-15T10:00:00.000Z",
+  "lastUpdated": "2025-08-07T09:17:40.953Z",
   "algorithm": {
     "name": "fortune-based-recommendation",
     "version": "v1.0",
@@ -20,7 +20,11 @@
         "large": "https://images.unsplash.com/photo-1578662996442-48f60103fc96?w=600&h=600&fit=crop"
       },
       "description": "纯铜制作，口含金币，寓意财源广进",
-      "tags": ["招财", "摆件", "铜制"],
+      "tags": [
+        "招财",
+        "摆件",
+        "铜制"
+      ],
       "seller": {
         "name": "开运阁",
         "rating": 4.8,
@@ -28,7 +32,10 @@
       },
       "stock": 50,
       "sales": 1200,
-      "fortuneAspects": ["wealth", "career"],
+      "fortuneAspects": [
+        "wealth",
+        "career"
+      ],
       "matchScore": 85,
       "recommendReason": "您的财运指数较高，这款招财金蟾能进一步提升财运",
       "minWealthScore": 60,
@@ -47,7 +54,11 @@
         "large": "https://images.unsplash.com/photo-1515562141207-7a88fb7ce338?w=600&h=600&fit=crop"
       },
       "description": "天然粉水晶，招桃花，促进人际关系",
-      "tags": ["桃花", "水晶", "手链"],
+      "tags": [
+        "桃花",
+        "水晶",
+        "手链"
+      ],
       "seller": {
         "name": "水晶之恋",
         "rating": 4.9,
@@ -55,7 +66,10 @@
       },
       "stock": 80,
       "sales": 800,
-      "fortuneAspects": ["love", "health"],
+      "fortuneAspects": [
+        "love",
+        "health"
+      ],
       "matchScore": 78,
       "recommendReason": "您的爱情运势有提升空间，粉水晶有助于招桃花",
       "minLoveScore": 40,
@@ -74,7 +88,11 @@
         "large": "https://images.unsplash.com/photo-1452827073306-6e6e661baf57?w=600&h=600&fit=crop"
       },
       "description": "天然竹材制作，寓意节节高升，事业有成",
-      "tags": ["事业", "竹制", "摆件"],
+      "tags": [
+        "事业",
+        "竹制",
+        "摆件"
+      ],
       "seller": {
         "name": "竹韵轩",
         "rating": 4.7,
@@ -82,11 +100,52 @@
       },
       "stock": 30,
       "sales": 450,
-      "fortuneAspects": ["career", "overall"],
+      "fortuneAspects": [
+        "career",
+        "overall"
+      ],
       "matchScore": 82,
       "recommendReason": "您的事业运势不错，竹节摆件能助您更上一层楼",
       "minCareerScore": 70,
       "minOverallScore": 60
+    },
+    {
+      "id": "prod_me16oqmw_nkkf7",
+      "name": "开运水晶球",
+      "category": "风水摆件",
+      "price": 199,
+      "originalPrice": 299,
+      "currency": "CNY",
+      "images": {
+        "thumbnail": "https://images.unsplash.com/photo-1518709268805-4e9042af2176?w=150&h=150&fit=crop",
+        "medium": "https://images.unsplash.com/photo-1518709268805-4e9042af2176?w=300&h=300&fit=crop",
+        "large": "https://images.unsplash.com/photo-1518709268805-4e9042af2176?w=600&h=600&fit=crop"
+      },
+      "description": "天然水晶制作，提升整体运势，适合放置在办公室或家中",
+      "tags": [
+        "水晶",
+        "开运",
+        "摆件",
+        "天然"
+      ],
+      "seller": {
+        "name": "水晶之家",
+        "rating": 4.9,
+        "location": "上海"
+      },
+      "stock": 50,
+      "sales": 0,
+      "fortuneAspects": [
+        "overall",
+        "wealth",
+        "career"
+      ],
+      "matchScore": 80,
+      "recommendReason": "您的整体运势和财运较好，这款水晶球能进一步增强运势",
+      "minWealthScore": 65,
+      "minCareerScore": 60,
+      "minLoveScore": 0,
+      "minHealthScore": 0
     }
   ],
   "recommendationRules": {
@@ -100,19 +159,34 @@
       "health": 0.1
     },
     "categoryPreferences": {
-      "high_wealth": ["风水摆件", "珠宝首饰"],
-      "high_love": ["水晶饰品", "珠宝首饰"],
-      "high_career": ["风水摆件", "书籍文化"],
-      "high_health": ["健康养生", "水晶饰品"]
+      "high_wealth": [
+        "风水摆件",
+        "珠宝首饰"
+      ],
+      "high_love": [
+        "水晶饰品",
+        "珠宝首饰"
+      ],
+      "high_career": [
+        "风水摆件",
+        "书籍文化"
+      ],
+      "high_health": [
+        "健康养生",
+        "水晶饰品"
+      ]
     }
   },
   "metadata": {
     "totalProducts": 3,
-    "categories": ["风水摆件", "水晶饰品"],
+    "categories": [
+      "风水摆件",
+      "水晶饰品"
+    ],
     "priceRange": {
       "min": 158,
       "max": 288
     },
     "averageRating": 4.8
   }
-} 
+}

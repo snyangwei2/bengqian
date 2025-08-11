@@ -5,6 +5,7 @@ import dotenv from 'dotenv';
 import { connectMongoDB, connectRedis, closeDatabaseConnections } from '@/config/database';
 import { corsMiddleware, handlePreflight } from '@/middleware/cors';
 import { errorHandler, notFoundHandler } from '@/middleware/errorHandler';
+import { setupApiMiddleware, getApiStatistics } from '@/middleware/apiMiddleware';
 
 // 导入路由
 import fortuneRoutes from '@/routes/fortune';
@@ -40,11 +41,15 @@ app.use(express.urlencoded({ extended: true, limit: '10mb' }));
 app.use(handlePreflight);
 app.use(corsMiddleware);
 
+// API中间件
+setupApiMiddleware(app);
+
 // 健康检查端点
 app.get('/health', async (req, res) => {
   try {
     const { checkDatabaseHealth } = await import('@/config/database');
     const health = await checkDatabaseHealth(redisClient);
+    const apiStats = getApiStatistics();
     
     res.json({
       status: 'ok',
@@ -52,6 +57,7 @@ app.get('/health', async (req, res) => {
       version: process.env.npm_package_version || '1.0.0',
       environment: process.env.NODE_ENV || 'development',
       services: health,
+      statistics: apiStats,
     });
   } catch (error) {
     res.status(500).json({
@@ -77,11 +83,31 @@ app.get('/', (req, res) => {
     description: '今日运势查询平台后端API服务',
     endpoints: {
       health: '/health',
-      fortune: `${apiPrefix}/fortune/calculate`,
-      products: `${apiPrefix}/products/recommend/:fortuneId`,
-      i18n: `${apiPrefix}/i18n/translations/:language`,
-      history: `${apiPrefix}/fortune/history/:userId`,
-      admin: `${apiPrefix}/admin/products/reload`,
+      fortune: {
+        calculate: `${apiPrefix}/fortune/calculate`,
+        detail: `${apiPrefix}/fortune/:fortuneId`,
+        history: `${apiPrefix}/fortune/history/:userId`,
+        stats: `${apiPrefix}/fortune/stats/:userId`,
+        batchCalculate: `${apiPrefix}/fortune/batch-calculate`
+      },
+      products: {
+        list: `${apiPrefix}/products`,
+        detail: `${apiPrefix}/products/:productId`,
+        categories: `${apiPrefix}/products/categories`,
+        search: `${apiPrefix}/products/search`,
+        recommend: `${apiPrefix}/products/recommend/:fortuneId`
+      },
+      i18n: {
+        translations: `${apiPrefix}/i18n/translations/:language`,
+        languages: `${apiPrefix}/i18n/languages`,
+        namespaces: `${apiPrefix}/i18n/namespaces`,
+        namespace: `${apiPrefix}/i18n/translations/:language/:namespace`
+      },
+      admin: {
+        productsReload: `${apiPrefix}/admin/products/reload`,
+        i18nReload: `${apiPrefix}/i18n/reload`,
+        i18nUpdate: `${apiPrefix}/i18n/update`
+      }
     },
     documentation: 'https://github.com/bengqian/api-docs',
   });
@@ -116,12 +142,12 @@ async function startServer() {
     const server = app.listen(port, host, () => {
       console.log('🚀 bengqian.com API服务器启动成功!');
       console.log(`📍 地址: http://${host}:${port}`);
-      console.log(`🔗 API端点:`);
-      console.log(`   POST http://${host}:${port}${apiPrefix}/fortune/calculate`);
-      console.log(`   GET  http://${host}:${port}${apiPrefix}/products/recommend/:fortuneId`);
-      console.log(`   GET  http://${host}:${port}${apiPrefix}/i18n/translations/:language`);
-      console.log(`   GET  http://${host}:${port}${apiPrefix}/fortune/history/:userId`);
-      console.log(`   POST http://${host}:${port}${apiPrefix}/admin/products/reload`);
+      console.log(`🔗 主要API端点:`);
+      console.log(`   运势计算: POST http://${host}:${port}${apiPrefix}/fortune/calculate`);
+      console.log(`   商品列表: GET  http://${host}:${port}${apiPrefix}/products`);
+      console.log(`   商品推荐: GET  http://${host}:${port}${apiPrefix}/products/recommend/:fortuneId`);
+      console.log(`   翻译内容: GET  http://${host}:${port}${apiPrefix}/i18n/translations/:language`);
+      console.log(`   用户历史: GET  http://${host}:${port}${apiPrefix}/fortune/history/:userId`);
       console.log(`🏥 健康检查: http://${host}:${port}/health`);
       console.log('✅ 后端API现在可以接收前端请求了!');
     });

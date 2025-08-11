@@ -7,6 +7,8 @@ export const pinia = createPinia()
 export { useFortuneStore } from './fortune'
 export { useUserStore } from './user'
 export { useAppStore } from './app'
+export { useProductStore } from './product'
+export { useUIStore } from './ui'
 
 // 导出类型
 export type * from './types'
